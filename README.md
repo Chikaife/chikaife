@@ -16,7 +16,7 @@ I am a Software Developer and Computer Science graduate focused on software engi
 *   **Director of Software @ Nigeria Association of Computing Students (NACOS)**
     *   Managed student developer teams and oversaw the deployment and maintenance of organizational digital platforms.
     *   Coordinated technical project workflows and collaborative software initiatives.
-*   **Freelance Frontend Developer**
+*   **Frontend Developer**
     *   Designed and built responsive, clean corporate websites with an emphasis on optimization and user interaction.
 
 ## 📊 Research & Academic Interests
